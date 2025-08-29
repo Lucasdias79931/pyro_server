@@ -1,5 +1,5 @@
 import Pyro5.api
-from processing import ServerProcessing  # importe sua classe
+from processing import ServerProcessing  
 
 def main():
     # Registrar o servidor no NameServer
