@@ -1,0 +1,4 @@
+biopython==1.85
+numpy==2.3.2
+Pyro5==5.15
+serpent==1.41
